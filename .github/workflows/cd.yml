@@ -1,6 +1,5 @@
 name: CD
 
-# بيشتغل بس لما تعمل release (tag بالشكل v1.0.0)
 on:
   push:
     tags: ["v*"]
