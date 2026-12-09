@@ -1,6 +1,6 @@
 name: CI
 
-# بيشتغل مع كل push وكل pull request
+
 on:
   push:
     branches: [main]
